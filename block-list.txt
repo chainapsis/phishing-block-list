@@ -2,6 +2,7 @@
 osmohub.com
 keplr-recovery.web.app
 keplr-sync.web.app
+keplrwallet.app
 web3authtranscript.com
 keplr-secure.live
 atomsdrops.com
