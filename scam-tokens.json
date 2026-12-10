@@ -211,6 +211,12 @@
       "baseDenom": "factory/juno1tm748xtl4wmxfn5hqn6r66tzv0csc3qsey04st/tuatom",
       "path": "transfer/channel-207",
       "coinDenom": "tuatom"
+    },
+    {
+      "denom": "ibc/CAC0AA68544DC179A685BB97DE6FD0C081F1EA85D20F63E9D28F23F90FA20309",
+      "baseDenom": "factory/osmo16g43xrc8q5a0049w9alwurvmfn2t89sp3d0xyr/atomcontrol1807",
+      "path": "transfer/channel-141",
+      "coinDenom": "atomcontrol1807"
     }
   ],
   "injective-1": [
