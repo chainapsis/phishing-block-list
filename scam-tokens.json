@@ -217,6 +217,12 @@
       "baseDenom": "factory/osmo16g43xrc8q5a0049w9alwurvmfn2t89sp3d0xyr/atomcontrol1807",
       "path": "transfer/channel-141",
       "coinDenom": "atomcontrol1807"
+    },
+    {
+      "denom": "ibc/A96142B2BFD991C8E40459E7EAB7E8073E9AC2272C2A0FAA8C1315A19F3DE8B5",
+      "baseDenom": "factory/osmo1nm7rd5n04n96zx5gjvkzqujtgjk7e9xr6azlgc/uatom",
+      "path": "transfer/channel-141",
+      "coinDenom": "uatom"
     }
   ],
   "injective-1": [
