@@ -243,6 +243,12 @@
       "baseDenom": "cw20:neutron1x7elz6pn5ylvxdlrl5tuff0qs29anryxsczdpk0e2t4tvemd5psqxem5h2",
       "path": "transfer/channel-1/transfer/channel-1718",
       "coinDenom": "ATOMDROPS"
+    },
+    {
+      "denom": "ibc/659DC02D00F251C6470316FCF4501CD5D87C007E26161305A21196A9FC177BDC",
+      "baseDenom": "cw20:neutron1tcl6d8vnhdeljgvm6ylggf7sn89p6yj92qr24jcpcqjz8vkygerse5k9tx",
+      "path": "transfer/channel-1/transfer/channel-1718",
+      "coinDenom": "ATOMREWARD"
     }
   ],
   "juno-1": [
