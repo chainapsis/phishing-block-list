@@ -291,6 +291,12 @@
       "baseDenom": "factory/juno1tm748xtl4wmxfn5hqn6r66tzv0csc3qsey04st/uusdc",
       "path": "transfer/channel-1/transfer/channel-141/transfer/channel-42",
       "coinDenom": "USDC.axl"
+    },
+    {
+      "denom": "ibc/F616FC3CCB65F38AB84742AFD782D8F6F8497390F2626531400AF9D0EF779DFD",
+      "baseDenom": "factory/osmo1zem8r6dv6u38f6qpg546zy30946av8h5srgug0s4gcyy6cfecf3seac083/alloyed/allDYDX",
+      "path": "transfer/channel-8",
+      "coinDenom": "allDYDX"
     }
   ],
   "juno-1": [
