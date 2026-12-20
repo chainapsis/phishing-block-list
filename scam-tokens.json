@@ -299,6 +299,15 @@
       "coinDenom": "allDYDX"
     }
   ],
+  "irishub-1": [
+    {
+      "denom": "ibc/ED07A3391A112B175915CD8FAF43A2DA8E4790EDE12566649D0C2F97716B8518",
+      "baseDenom": "uosmo",
+      "path": "transfer/channel-0",
+      "ticker": "OSMO",
+      "coinDenom": "uosmo"
+    }
+  ],
   "juno-1": [
     {
       "denom": "ibc/2C4920CAD91B6FF7E2AFFFA260083FD0B4178B80D190F0F25D771B834436C108",
