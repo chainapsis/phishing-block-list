@@ -267,6 +267,30 @@
       "baseDenom": "cw20:neutron15erx8xrlhentrzkud2zj6dywp23vkdfmed2ztyl3f5hjm39myn3shrqasq",
       "path": "transfer/channel-1/transfer/channel-1434",
       "coinDenom": "COSMOSREWARD"
+    },
+    {
+      "denom": "ibc/DD69FC913CF22AAE2E3825D61053ECFAECF6EBF71597AD280FC009446D1CD9F9",
+      "baseDenom": "factory/juno1tm748xtl4wmxfn5hqn6r66tzv0csc3qsey04st/tuatom",
+      "path": "transfer/channel-1/transfer/channel-141/transfer/channel-42",
+      "coinDenom": "ATOM2.0"
+    },
+    {
+      "denom": "ibc/6D3B71F32E9DE2FCFEB5AB5D2B2558336BEDFEACEC464A894ADFBA215F21BEC2",
+      "baseDenom": "factory/juno1tm748xtl4wmxfn5hqn6r66tzv0csc3qsey04st/uatom",
+      "path": "transfer/channel-1/transfer/channel-141/transfer/channel-42",
+      "coinDenom": "ATOMREWARDS"
+    },
+    {
+      "denom": "ibc/A817367681E15CE68BDC797F8A76BC0EF83D336C273583815828840508F5008F",
+      "baseDenom": "factory/juno1tm748xtl4wmxfn5hqn6r66tzv0csc3qsey04st/uatomdrops",
+      "path": "transfer/channel-1/transfer/channel-141/transfer/channel-42",
+      "coinDenom": "ATOMDROPS"
+    },
+    {
+      "denom": "ibc/0568CB0F3659BE7071F3E394CC1CB442283CE1B2AAC0ECED6AB3EB779C0F98DF",
+      "baseDenom": "factory/juno1tm748xtl4wmxfn5hqn6r66tzv0csc3qsey04st/uusdc",
+      "path": "transfer/channel-1/transfer/channel-141/transfer/channel-42",
+      "coinDenom": "USDC.axl"
     }
   ],
   "juno-1": [
