@@ -261,6 +261,12 @@
       "baseDenom": "cw20:neutron10qcewayet2sv54azac75y23ruxnsjqzl7eaul50ap9tz2tlv23pqnzdkl5",
       "path": "transfer/channel-1/transfer/channel-1718",
       "coinDenom": "COSMOSDROP"
+    },
+    {
+      "denom": "ibc/7A7C165E837D79332150AB529FDA205B0766387A8EF1D632F8959F4E22E0E6E5",
+      "baseDenom": "cw20:neutron15erx8xrlhentrzkud2zj6dywp23vkdfmed2ztyl3f5hjm39myn3shrqasq",
+      "path": "transfer/channel-1/transfer/channel-1434",
+      "coinDenom": "COSMOSREWARD"
     }
   ],
   "juno-1": [
