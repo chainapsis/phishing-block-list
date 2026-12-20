@@ -237,6 +237,12 @@
       "baseDenom": "factory/inj1cl73qehnazz6epzx2zwa9e69dt5nhrsjy6g276/lockedusdc1787640750",
       "path": "",
       "coinDenom": "lockedusdc1787640750"
+    },
+    {
+      "denom": "ibc/D9962BB40E0F557A70F49E658E44F3AE7093AC96B32068767C3BB6BD1A22449D",
+      "baseDenom": "cw20:neutron1x7elz6pn5ylvxdlrl5tuff0qs29anryxsczdpk0e2t4tvemd5psqxem5h2",
+      "path": "transfer/channel-1/transfer/channel-1718",
+      "coinDenom": "ATOMDROPS"
     }
   ],
   "juno-1": [
