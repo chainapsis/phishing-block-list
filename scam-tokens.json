@@ -255,6 +255,12 @@
       "baseDenom": "cw20:neutron1l8eztf2kkk4mvhgatxwl0fgt2u2583yc4hn8nffsrxtsw737lrzsgefpdr",
       "path": "transfer/channel-1/transfer/channel-1718",
       "coinDenom": "ATOMAIRDROP"
+    },
+    {
+      "denom": "ibc/EA4C7D111D0639A1B06374E5B40CCDA9691815A447491BA9FC33251A31D8FF6B",
+      "baseDenom": "cw20:neutron10qcewayet2sv54azac75y23ruxnsjqzl7eaul50ap9tz2tlv23pqnzdkl5",
+      "path": "transfer/channel-1/transfer/channel-1718",
+      "coinDenom": "COSMOSDROP"
     }
   ],
   "juno-1": [
