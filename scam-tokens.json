@@ -225,6 +225,14 @@
       "coinDenom": "uatom"
     }
   ],
+  "crypto-org-chain-mainnet-1": [
+    {
+      "denom": "ibc/6F6D4FEFB92731E116948D77E1B6EB913812F7A2988F40D65142B91327AA7851",
+      "baseDenom": "factory/osmo16g43xrc8q5a0049w9alwurvmfn2t89sp3d0xyr/OSMO",
+      "path": "transfer/channel-10",
+      "coinDenom": "OSMO"
+    }
+  ],
   "injective-1": [
     {
       "denom": "factory/inj10y97meexththnfm3wf7pc8jtw2uxx7xrgp0sgz/USDT",
