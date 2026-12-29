@@ -1,6 +1,9 @@
 𝗼𝘀𝗺𝗼𝗵𝘂𝗯.𝗰𝗼𝗺
 osmohub.com
 keplr-recovery.web.app
+keplrdesktopapp.com
+wallet.keplr.to
+keplrwallet.to
 keplr-sync.web.app
 keplrwallet.app
 keplr.st
